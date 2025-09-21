@@ -17,9 +17,6 @@ pids
 # Environment variables
 .env
 
-# Database local (si no quieres versionar tu db.json de pruebas)
-db.json
-
 # Coverage reports
 coverage/
 

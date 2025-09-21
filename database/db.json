@@ -1,0 +1,27 @@
+{
+  "tickets": [
+    {
+      "id": "3164bf12-6e2c-4114-a580-c4b75f560841",
+      "title": "Error en reportes",
+      "description": "El módulo de reportes no carga",
+      "status": "nuevo",
+      "priority": "low"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "664af9e2-5a63-4f72-a9f5-9d46a87425ef",
+      "type": "email",
+      "message": "Nuevo ticket creado: Error en reportes",
+      "status": "pending",
+      "ticketId": "3164bf12-6e2c-4114-a580-c4b75f560841"
+    },
+    {
+      "id": "2764ec50-6f1b-44c3-b140-7f21af881dd5",
+      "type": "email",
+      "message": "El ticket 3164bf12-6e2c-4114-a580-c4b75f560841 fue asignado a undefined",
+      "status": "pending",
+      "ticketId": "3164bf12-6e2c-4114-a580-c4b75f560841"
+    }
+  ]
+}
