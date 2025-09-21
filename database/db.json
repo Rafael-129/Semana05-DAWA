@@ -1,27 +1,21 @@
 {
   "tickets": [
     {
-      "id": "3164bf12-6e2c-4114-a580-c4b75f560841",
-      "title": "Error en reportes",
-      "description": "El módulo de reportes no carga",
+      "id": "a1558fb4-4da5-441b-832d-d22ac7d03521",
+      "title": "Error en login",
+      "description": "El usuario no puede acceder al sistema",
       "status": "nuevo",
-      "priority": "low"
+      "priority": "high",
+      "assignedUser": null
     }
   ],
   "notifications": [
     {
-      "id": "664af9e2-5a63-4f72-a9f5-9d46a87425ef",
+      "id": "dc40ca8e-8ce5-4561-9e08-44f23d7bdf11",
       "type": "email",
-      "message": "Nuevo ticket creado: Error en reportes",
+      "message": "Nuevo ticket creado: Error en login",
       "status": "pending",
-      "ticketId": "3164bf12-6e2c-4114-a580-c4b75f560841"
-    },
-    {
-      "id": "2764ec50-6f1b-44c3-b140-7f21af881dd5",
-      "type": "email",
-      "message": "El ticket 3164bf12-6e2c-4114-a580-c4b75f560841 fue asignado a undefined",
-      "status": "pending",
-      "ticketId": "3164bf12-6e2c-4114-a580-c4b75f560841"
+      "ticketId": "a1558fb4-4da5-441b-832d-d22ac7d03521"
     }
   ]
 }
